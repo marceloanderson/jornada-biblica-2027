@@ -203,8 +203,8 @@ body { font-family: var(--font-sans); -webkit-font-smoothing: antialiased; }
 .journey-input { width: 65px; }
 .journey-range { accent-color: var(--primary); height: 14px; }
 .spotlight { background: radial-gradient(380px circle at var(--mx, 50%) var(--my, 50%), color-mix(in oklab, var(--primary) 18%, transparent), transparent 60%); }
-.host-photo { aspect-ratio: 1; max-width: 350px; border: 1px solid var(--border); background: var(--surface); border-radius: 8px; overflow: hidden; box-shadow: var(--panel-shadow); }
-.host-photo img { height: 100%; width: 100%; object-fit: cover; }
+.host-photo { aspect-ratio: 7/9; width: 100%; max-width: 380px; border: 1px solid var(--border); background: var(--surface); border-radius: 12px; overflow: hidden; box-shadow: var(--panel-shadow); }
+.host-photo img { height: 100%; width: 100%; object-fit: cover; object-position: center; }
 .final-call { background: var(--call-background); border-top: 1px solid var(--border); }
 :focus-visible { outline: 2px solid var(--ring); outline-offset: 3px; }
 @media(min-width: 1500px) { .journey-hero { padding-top: 160px; } }
@@ -217,7 +217,7 @@ body { font-family: var(--font-sans); -webkit-font-smoothing: antialiased; }
   .hero-bottom { margin-top: 30px; }
   .section-title { font-size: 38px; }
   .hub-sidebar { border-right: 0; border-bottom: 1px solid var(--border); }
-  .host-photo { width: 100%; max-width: none; aspect-ratio: 1.4; }
+  .host-photo { width: 100%; max-width: 340px; aspect-ratio: 7/9; margin-inline: auto; }
 }
 @media(max-width: 360px) { .hero-title { font-size: 44px; } }
 @media(prefers-reduced-motion: reduce) {
