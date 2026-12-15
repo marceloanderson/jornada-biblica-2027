@@ -2,7 +2,7 @@ import { AnimatePresence, motion } from "framer-motion";
 
 const PARTICLES = Array.from({ length: 18 }, (_, i) => {
   const angle = (i / 18) * Math.PI * 2;
-  return { x: Math.cos(angle) * (70 + (i % 3) * 25), y: Math.sin(angle) * (70 + (i % 3) * 25), c: i % 2 === 0 ? "var(--primary)" : "var(--accent)" };
+  return { x: Math.cos(angle) * (70 + (i % 3) * 25), y: Math.sin(angle) * (70 + (i % 3) * 25), c: i % 2 === 0 ? "var(--primary)" : "oklch(0.68 0.16 15)" };
 });
 
 export function Celebration({ show }: { show: boolean }) {

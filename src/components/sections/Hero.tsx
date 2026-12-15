@@ -27,7 +27,7 @@ export function Hero() {
           transition={{ duration: 0.7 }}
         >
           <div className="status-tag">
-            <span className="size-1.5 shrink-0 rounded-full bg-primary" /> INÍCIO EM 1º DE JANEIRO ·
+            <span className="size-2 shrink-0 rounded-full bg-primary" /> INÍCIO EM 1º DE JANEIRO ·
             GRUPO ABERTO
           </div>
           <p className="mt-8 text-sm text-primary">JORNADA BÍBLICA 2027</p>

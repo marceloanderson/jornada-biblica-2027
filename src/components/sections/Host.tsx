@@ -38,7 +38,7 @@ export function Host() {
             companhia em cada etapa. Não é sobre correr para terminar. É sobre permitir que cada
             leitura encontre espaço na vida.
           </p>
-          <blockquote className="mt-7 border-l-2 border-primary pl-5">
+          <blockquote className="mt-7 border-l-2 border-primary/40 pl-5">
             <Quote className="mb-2 size-5 text-primary" />
             <p className="font-display text-2xl">
               Que 2027 seja o ano em que a Palavra deixe de ser uma meta e se torne um encontro
