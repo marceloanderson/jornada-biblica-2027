@@ -26,8 +26,10 @@ export function Navbar() {
       <nav
         aria-label="Principal"
         className={cn(
-          "mx-auto flex max-w-6xl items-center justify-between gap-3 rounded-full px-3 py-2 pl-4 transition-all",
-          scrolled ? "glass bg-background/70 shadow-lg" : "border border-transparent",
+          "mx-auto flex max-w-6xl items-center justify-between gap-3 rounded-full px-3 py-2 pl-4 transition-all duration-300",
+          scrolled
+            ? "glass bg-background/85 shadow-sm border-border text-foreground"
+            : "border border-white/12 bg-black/25 text-white backdrop-blur-md",
         )}
       >
         <a href="#topo" className="flex min-w-0 items-center gap-2">
@@ -38,16 +40,23 @@ export function Navbar() {
             {siteConfig.name}
           </span>
         </a>
-        <ul className="hidden items-center gap-6 text-sm text-muted-foreground md:flex">
+        <ul className={cn("hidden items-center gap-6 text-sm md:flex", scrolled ? "text-muted-foreground" : "text-white/80")}>
           {LINKS.map((l) => (
             <li key={l.href}>
-              <a href={l.href} className="transition-colors hover:text-foreground">{l.label}</a>
+              <a href={l.href} className={cn("transition-colors", scrolled ? "hover:text-foreground" : "hover:text-white")}>{l.label}</a>
             </li>
           ))}
         </ul>
         <div className="flex shrink-0 items-center gap-2">
-          <a href="#hoje" className="hidden rounded-full bg-surface-strong px-3 py-1.5 text-xs font-medium tabular-nums text-muted-foreground sm:block" title="Seu progresso">
-            <span className="text-foreground">{hydrated ? stats.completedCount : 0}</span>/365
+          <a
+            href="#hoje"
+            className={cn(
+              "hidden rounded-full px-3 py-1.5 text-xs font-medium tabular-nums sm:block",
+              scrolled ? "bg-surface-strong text-muted-foreground" : "bg-white/15 text-white/90",
+            )}
+            title="Seu progresso"
+          >
+            <span className={scrolled ? "text-foreground" : "text-white"}>{hydrated ? stats.completedCount : 0}</span>/365
           </a>
           <WhatsAppButton label="Grupo VIP" pulse={false} className="min-h-9 px-3 py-2 text-xs" />
         </div>

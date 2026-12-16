@@ -181,7 +181,55 @@ body { font-family: var(--font-sans); -webkit-font-smoothing: antialiased; }
   --call-background: linear-gradient(180deg, transparent 0%, oklch(0.48 0.14 155 / 5%) 100%);
 }
 * { letter-spacing: 0; }
-.journey-hero { position: relative; overflow: hidden; padding: 135px 0 45px; }
+.journey-hero {
+  position: relative;
+  overflow: hidden;
+  padding: 135px 0 45px;
+  --background: oklch(0.18 0.045 155);
+  --foreground: oklch(0.98 0.01 100);
+  --card: oklch(0.22 0.05 155);
+  --card-foreground: oklch(0.98 0.01 100);
+  --popover: oklch(0.22 0.05 155);
+  --popover-foreground: oklch(0.98 0.01 100);
+  --primary: oklch(0.76 0.16 155);
+  --primary-foreground: oklch(0.13 0.04 155);
+  --muted-foreground: oklch(0.72 0.025 150);
+  --accent: oklch(0.90 0.06 15);
+  --accent-foreground: oklch(0.16 0.05 155);
+  --border: oklch(0.76 0.16 155 / 16%);
+  --surface: oklch(0.76 0.16 155 / 8%);
+  --surface-strong: oklch(0.76 0.16 155 / 14%);
+  --gradient-warm: linear-gradient(125deg, oklch(0.76 0.16 155) 0%, oklch(0.82 0.12 120) 45%, oklch(0.90 0.06 15) 100%);
+  --hero-overlay: linear-gradient(90deg, oklch(0.18 0.045 155 / 96%) 0%, oklch(0.18 0.045 155 / 76%) 45%, oklch(0.18 0.045 155 / 20%) 100%);
+  --hero-bottom: linear-gradient(0deg, oklch(0.985 0.006 145) 0%, oklch(0.985 0.006 145 / 92%) 10%, oklch(0.18 0.045 155 / 75%) 30%, transparent 75%);
+  --panel-shadow: 0 16px 70px oklch(0.04 0.03 155 / 50%);
+  background-color: var(--background);
+  color: var(--foreground);
+}
+.journey-hero .glass {
+  background-color: oklch(0.22 0.05 155 / 65%);
+  backdrop-filter: blur(14px);
+  border: 1px solid var(--border);
+  box-shadow: 0 8px 32px 0 oklch(0.06 0.03 155 / 35%);
+  color: var(--foreground);
+}
+.journey-hero .status-tag {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  color: var(--foreground);
+  box-shadow: 0 2px 10px -2px oklch(0 0 0 / 25%);
+}
+.journey-hero .scroll-circle {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  color: var(--foreground);
+}
+.journey-hero .hero-preview {
+  background: var(--card);
+  border: 1px solid var(--border);
+  box-shadow: var(--panel-shadow);
+  color: var(--card-foreground);
+}
 .hero-photo { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center; }
 .hero-shade { position: absolute; inset: 0; background: var(--hero-overlay); }
 .hero-shade::after { content: ""; position: absolute; inset: 0; background: var(--hero-bottom); }
@@ -212,7 +260,7 @@ body { font-family: var(--font-sans); -webkit-font-smoothing: antialiased; }
   .journey-hero { padding-top: 110px; padding-bottom: 35px; }
   .hero-title { font-size: 51px; }
   .hero-photo { object-position: 70% center; }
-  .hero-shade { background: color-mix(in oklab, var(--background) 88%, transparent); }
+  .journey-hero .hero-shade { background: color-mix(in oklab, var(--background) 82%, transparent); }
   .hero-preview { width: 100%; }
   .hero-bottom { margin-top: 30px; }
   .section-title { font-size: 38px; }
