@@ -1,5 +1,6 @@
-import { Quote, Heart } from "lucide-react";
+import { Quote, Heart, Instagram, Youtube } from "lucide-react";
 import { siteConfig } from "@/config/siteConfig";
+import { Button } from "@/components/ui/button";
 export function Host() {
   return (
     <section className="section-band py-24">
@@ -49,6 +50,47 @@ export function Host() {
             {siteConfig.host.name || "Equipe Jornada Bíblica 2027"}
           </p>
           <p className="mt-1 text-xs text-muted-foreground">{siteConfig.host.role}</p>
+
+          {(siteConfig.social.instagram || siteConfig.social.youtube) && (
+            <div className="mt-6 flex flex-wrap items-center gap-3">
+              {siteConfig.social.instagram && (
+                <Button
+                  asChild
+                  variant="outline"
+                  size="sm"
+                  className="h-9 rounded-full border-border/80 px-4 text-xs font-medium shadow-xs transition-all hover:border-primary/40 hover:bg-secondary"
+                >
+                  <a
+                    href={siteConfig.social.instagram}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label={`Acessar Instagram de ${siteConfig.host.name || "Nathaly Moraes"}`}
+                  >
+                    <Instagram className="size-4 text-primary" />
+                    <span>Instagram</span>
+                  </a>
+                </Button>
+              )}
+              {siteConfig.social.youtube && (
+                <Button
+                  asChild
+                  variant="outline"
+                  size="sm"
+                  className="h-9 rounded-full border-border/80 px-4 text-xs font-medium shadow-xs transition-all hover:border-primary/40 hover:bg-secondary"
+                >
+                  <a
+                    href={siteConfig.social.youtube}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label={`Acessar canal do YouTube de ${siteConfig.host.name || "Nathaly Moraes"}`}
+                  >
+                    <Youtube className="size-4 text-primary" />
+                    <span>YouTube</span>
+                  </a>
+                </Button>
+              )}
+            </div>
+          )}
         </div>
       </div>
     </section>

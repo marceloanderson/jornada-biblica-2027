@@ -6,7 +6,7 @@ const BENEFITS = [
   {
     icon: BellRing,
     title: "A Palavra antes do mundo.",
-    text: "Todos os dias, às 5h, a leitura chega no seu WhatsApp. Um convite para começar o dia com o que realmente importa.",
+    text: "Todos os dias, às 5h, a leitura é postada no grupo do WhatsApp. Um convite para começar o dia com o que realmente importa.",
     tag: "LEMBRETE DIÁRIO",
   },
   {
