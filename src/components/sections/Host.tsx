@@ -58,7 +58,7 @@ export function Host() {
                   asChild
                   variant="outline"
                   size="sm"
-                  className="h-9 rounded-full border-border/80 px-4 text-xs font-medium shadow-xs transition-all hover:border-primary/40 hover:bg-secondary"
+                  className="h-7 rounded-full border-border/80 px-4 text-xs font-medium shadow-xs transition-all hover:border-primary/40 hover:bg-secondary"
                 >
                   <a
                     href={siteConfig.social.instagram}
@@ -76,7 +76,7 @@ export function Host() {
                   asChild
                   variant="outline"
                   size="sm"
-                  className="h-9 rounded-full border-border/80 px-4 text-xs font-medium shadow-xs transition-all hover:border-primary/40 hover:bg-secondary"
+                  className="h-7 rounded-full border-border/80 px-4 text-xs font-medium shadow-xs transition-all hover:border-primary/40 hover:bg-secondary"
                 >
                   <a
                     href={siteConfig.social.youtube}
