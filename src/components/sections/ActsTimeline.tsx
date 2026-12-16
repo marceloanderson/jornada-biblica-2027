@@ -26,7 +26,7 @@ export function ActsTimeline() {
           <RevealItem>
             <p className="mt-4 text-muted-foreground">
               A maioria dos planos começa em Gênesis e perde leitores em março. A Jornada foi
-              desenhada em 3 atos para manter você em movimento o ano inteiro.
+              desenhada em 3 fases para manter você em movimento o ano inteiro.
             </p>
           </RevealItem>
         </Reveal>
