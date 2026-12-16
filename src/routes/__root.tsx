@@ -83,13 +83,25 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
       { title: "Jornada Bíblica 2027" },
-      { name: "description", content: "A Bíblia toda em um ano. Uma leitura por dia e uma comunidade ao seu lado." },
-      
+      {
+        name: "description",
+        content: "A Bíblia toda em um ano. Uma leitura por dia e uma comunidade ao seu lado.",
+      },
+
+      { property: "og:site_name", content: "Jornada Bíblica 2027" },
       { property: "og:title", content: "Jornada Bíblica 2027" },
-      { property: "og:description", content: "A Bíblia toda em um ano. Uma leitura por dia e uma comunidade ao seu lado." },
+      {
+        property: "og:description",
+        content: "A Bíblia toda em um ano. Uma leitura por dia e uma comunidade ao seu lado.",
+      },
       { property: "og:type", content: "website" },
+      { property: "og:locale", content: "pt_BR" },
+      { property: "og:image", content: "/share-image.jpg" },
+      { property: "og:image:type", content: "image/jpeg" },
+      { property: "og:image:width", content: "800" },
+      { property: "og:image:height", content: "800" },
       { name: "twitter:card", content: "summary_large_image" },
-      
+      { name: "twitter:image", content: "/share-image.jpg" },
     ],
     links: [
       {
@@ -97,7 +109,10 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
         href: appCss,
       },
       { rel: "icon", href: "/favicon.svg", type: "image/svg+xml" },
-      { rel: "stylesheet", href: "https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&display=swap" },
+      {
+        rel: "stylesheet",
+        href: "https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&display=swap",
+      },
     ],
   }),
   shellComponent: RootShell,
@@ -126,7 +141,9 @@ function RootComponent() {
   return (
     <QueryClientProvider client={queryClient}>
       {/* Required: nested routes render here. Removing <Outlet /> breaks all child routes. */}
-      <MotionConfig reducedMotion="user"><Outlet /></MotionConfig>
+      <MotionConfig reducedMotion="user">
+        <Outlet />
+      </MotionConfig>
     </QueryClientProvider>
   );
 }
