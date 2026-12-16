@@ -176,7 +176,8 @@ export function ReadingHub() {
                     }
                     className={cn(
                       "h-8 px-0 tabular-nums transition-all",
-                      d.day === selected && "ring-2 ring-primary ring-offset-1 ring-offset-background font-bold",
+                      d.day === selected &&
+                        "ring-2 ring-primary ring-offset-1 ring-offset-background font-bold",
                     )}
                     aria-label={`Dia ${d.day}, ${d.dateLabel}${completed.has(d.day) ? ", concluído" : ""}`}
                     aria-pressed={d.day === selected}
@@ -217,6 +218,7 @@ export function ReadingHub() {
                 </AnimatePresence>
                 <div className="mt-6 flex flex-wrap gap-3">
                   <Button
+                    style={{ display: "none" }}
                     variant={read ? "completed" : "warm"}
                     size="lg"
                     disabled={!hydrated}
