@@ -36,14 +36,25 @@ export function Navbar() {
           <span className="grid size-8 shrink-0 place-items-center rounded-full bg-gradient-warm text-primary-foreground">
             <BookOpen className="size-4" />
           </span>
-          <span className="truncate text-xs sm:text-sm font-semibold">
-            {siteConfig.name}
-          </span>
+          <span className="truncate text-xs sm:text-sm font-semibold">{siteConfig.name}</span>
         </a>
-        <ul className={cn("hidden items-center gap-6 text-sm md:flex", scrolled ? "text-muted-foreground" : "text-white/80")}>
+        <ul
+          className={cn(
+            "hidden items-center gap-6 text-sm md:flex",
+            scrolled ? "text-muted-foreground" : "text-white/80",
+          )}
+        >
           {LINKS.map((l) => (
             <li key={l.href}>
-              <a href={l.href} className={cn("transition-colors", scrolled ? "hover:text-foreground" : "hover:text-white")}>{l.label}</a>
+              <a
+                href={l.href}
+                className={cn(
+                  "transition-colors",
+                  scrolled ? "hover:text-foreground" : "hover:text-white",
+                )}
+              >
+                {l.label}
+              </a>
             </li>
           ))}
         </ul>
@@ -56,9 +67,16 @@ export function Navbar() {
             )}
             title="Seu progresso"
           >
-            <span className={scrolled ? "text-foreground" : "text-white"}>{hydrated ? stats.completedCount : 0}</span>/365
+            <span className={scrolled ? "text-foreground" : "text-white"}>
+              {hydrated ? stats.completedCount : 0}
+            </span>
+            /365
           </a>
-          <WhatsAppButton label="Grupo VIP" pulse={false} className="min-h-9 px-3 py-2 text-xs" />
+          <WhatsAppButton
+            label="Grupo da Leitura"
+            pulse={false}
+            className="min-h-9 px-3 py-2 text-xs"
+          />
         </div>
       </nav>
     </header>

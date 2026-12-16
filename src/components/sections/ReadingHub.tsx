@@ -174,7 +174,10 @@ export function ReadingHub() {
                     variant={
                       d.day === selected ? "dayActive" : completed.has(d.day) ? "dayDone" : "day"
                     }
-                    className="h-8 px-0 tabular-nums"
+                    className={cn(
+                      "h-8 px-0 tabular-nums transition-all",
+                      d.day === selected && "ring-2 ring-primary ring-offset-1 ring-offset-background font-bold",
+                    )}
                     aria-label={`Dia ${d.day}, ${d.dateLabel}${completed.has(d.day) ? ", concluído" : ""}`}
                     aria-pressed={d.day === selected}
                     onClick={() => navigate(d.day)}

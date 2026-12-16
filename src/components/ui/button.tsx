@@ -15,8 +15,9 @@ const buttonVariants = cva(
         completed: "bg-success/15 text-success border border-success/30 hover:bg-success/20",
         actActive: "border border-primary/25 bg-primary/10 text-primary",
         act: "border border-transparent text-muted-foreground hover:bg-surface-strong hover:text-foreground",
-        dayActive: "bg-primary text-primary-foreground",
-        dayDone: "bg-success/15 text-success hover:bg-success/25",
+        dayActive: "bg-primary text-primary-foreground font-bold shadow-xs",
+        dayDone:
+          "bg-[oklch(22%_0.05_155/0.65)] text-white border border-primary/30 font-medium shadow-xs hover:bg-[oklch(22%_0.05_155/0.8)]",
         day: "bg-surface text-muted-foreground hover:bg-surface-strong hover:text-foreground",
         default: "bg-primary text-primary-foreground shadow-xs hover:bg-primary/90",
         destructive: "bg-destructive text-destructive-foreground shadow-xs hover:bg-destructive/90",
