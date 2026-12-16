@@ -9,19 +9,54 @@ interface Book {
 }
 
 const NT: Book[] = [
-  { name: "Mateus", chapters: 28, pace: 4, theme: "Jesus, o Rei prometido, anuncia o Reino dos céus." },
-  { name: "Marcos", chapters: 16, pace: 4, theme: "O Servo que age: Jesus em movimento, curando e ensinando." },
-  { name: "Lucas", chapters: 24, pace: 4.5, theme: "O Filho do Homem que busca e salva o que se havia perdido." },
+  {
+    name: "Mateus",
+    chapters: 28,
+    pace: 4,
+    theme: "Jesus, o Rei prometido, anuncia o Reino dos céus.",
+  },
+  {
+    name: "Marcos",
+    chapters: 16,
+    pace: 4,
+    theme: "O Servo que age: Jesus em movimento, curando e ensinando.",
+  },
+  {
+    name: "Lucas",
+    chapters: 24,
+    pace: 4.5,
+    theme: "O Filho do Homem que busca e salva o que se havia perdido.",
+  },
   { name: "João", chapters: 21, pace: 4.5, theme: "O Verbo se fez carne: crer para ter vida." },
-  { name: "Atos", chapters: 28, pace: 4.5, theme: "O Espírito Santo move a Igreja até os confins da terra." },
+  {
+    name: "Atos",
+    chapters: 28,
+    pace: 4.5,
+    theme: "O Espírito Santo move a Igreja até os confins da terra.",
+  },
   { name: "Romanos", chapters: 16, pace: 4, theme: "Justificados pela fé, vivos pela graça." },
-  { name: "1 Coríntios", chapters: 16, pace: 3.5, theme: "Uma igreja real aprendendo o caminho do amor." },
+  {
+    name: "1 Coríntios",
+    chapters: 16,
+    pace: 3.5,
+    theme: "Uma igreja real aprendendo o caminho do amor.",
+  },
   { name: "2 Coríntios", chapters: 13, pace: 3.5, theme: "Força que se aperfeiçoa na fraqueza." },
   { name: "Gálatas", chapters: 6, pace: 3, theme: "Liberdade em Cristo e o fruto do Espírito." },
   { name: "Efésios", chapters: 6, pace: 3, theme: "Assentados com Cristo, andando em amor." },
-  { name: "Filipenses", chapters: 4, pace: 3, theme: "Alegria que não depende das circunstâncias." },
+  {
+    name: "Filipenses",
+    chapters: 4,
+    pace: 3,
+    theme: "Alegria que não depende das circunstâncias.",
+  },
   { name: "Colossenses", chapters: 4, pace: 3, theme: "Cristo, supremo sobre tudo." },
-  { name: "1 Tessalonicenses", chapters: 5, pace: 2.5, theme: "Esperança viva na volta do Senhor." },
+  {
+    name: "1 Tessalonicenses",
+    chapters: 5,
+    pace: 2.5,
+    theme: "Esperança viva na volta do Senhor.",
+  },
   { name: "2 Tessalonicenses", chapters: 3, pace: 2.5, theme: "Firmes enquanto esperamos." },
   { name: "1 Timóteo", chapters: 6, pace: 3, theme: "Cuidando da casa de Deus com fidelidade." },
   { name: "2 Timóteo", chapters: 4, pace: 3, theme: "Combati o bom combate, guardei a fé." },
@@ -41,29 +76,79 @@ const NT: Book[] = [
 const OT: Book[] = [
   { name: "Gênesis", chapters: 50, pace: 4.5, theme: "Os começos: criação, queda e promessa." },
   { name: "Êxodo", chapters: 40, pace: 4.5, theme: "Deus liberta seu povo e habita no meio dele." },
-  { name: "Levítico", chapters: 27, pace: 4, theme: "Santidade: como um povo se aproxima de um Deus santo." },
+  {
+    name: "Levítico",
+    chapters: 27,
+    pace: 4,
+    theme: "Santidade: como um povo se aproxima de um Deus santo.",
+  },
   { name: "Números", chapters: 36, pace: 4.5, theme: "O deserto que forma um povo." },
   { name: "Deuteronômio", chapters: 34, pace: 4.5, theme: "Escolha a vida: a aliança renovada." },
   { name: "Josué", chapters: 24, pace: 4, theme: "Sê forte e corajoso: a terra prometida." },
   { name: "Juízes", chapters: 21, pace: 4.5, theme: "Ciclos de queda e o socorro de Deus." },
   { name: "Rute", chapters: 4, pace: 3.5, theme: "Lealdade, redenção e um novo começo." },
-  { name: "1 Samuel", chapters: 31, pace: 4.5, theme: "O povo pede um rei; Deus escolhe um coração." },
-  { name: "2 Samuel", chapters: 24, pace: 4.5, theme: "O reinado de Davi e a promessa de um trono eterno." },
+  {
+    name: "1 Samuel",
+    chapters: 31,
+    pace: 4.5,
+    theme: "O povo pede um rei; Deus escolhe um coração.",
+  },
+  {
+    name: "2 Samuel",
+    chapters: 24,
+    pace: 4.5,
+    theme: "O reinado de Davi e a promessa de um trono eterno.",
+  },
   { name: "1 Reis", chapters: 22, pace: 5, theme: "Sabedoria, templo e o reino dividido." },
   { name: "2 Reis", chapters: 25, pace: 5, theme: "Profetas, reis e o caminho até o exílio." },
-  { name: "1 Crônicas", chapters: 29, pace: 4.5, theme: "A história revisitada a partir da adoração." },
-  { name: "2 Crônicas", chapters: 36, pace: 4.5, theme: "Reis que buscaram ou abandonaram o Senhor." },
+  {
+    name: "1 Crônicas",
+    chapters: 29,
+    pace: 4.5,
+    theme: "A história revisitada a partir da adoração.",
+  },
+  {
+    name: "2 Crônicas",
+    chapters: 36,
+    pace: 4.5,
+    theme: "Reis que buscaram ou abandonaram o Senhor.",
+  },
   { name: "Esdras", chapters: 10, pace: 4, theme: "O retorno e a reconstrução do altar." },
   { name: "Neemias", chapters: 13, pace: 4.5, theme: "Muros reerguidos com oração e trabalho." },
-  { name: "Ester", chapters: 10, pace: 3.5, theme: "Para um tempo como este: a providência oculta." },
+  {
+    name: "Ester",
+    chapters: 10,
+    pace: 3.5,
+    theme: "Para um tempo como este: a providência oculta.",
+  },
   { name: "Jó", chapters: 42, pace: 3.5, theme: "Fé no meio da dor e o Deus que responde." },
   { name: "Eclesiastes", chapters: 12, pace: 3, theme: "Tudo é passageiro; teme a Deus." },
   { name: "Cantares", chapters: 8, pace: 3, theme: "A beleza do amor que Deus criou." },
   { name: "Isaías", chapters: 66, pace: 4, theme: "Consolai o meu povo: o Servo e a salvação." },
-  { name: "Jeremias", chapters: 52, pace: 4.5, theme: "Um profeta em lágrimas e uma nova aliança." },
-  { name: "Lamentações", chapters: 5, pace: 3.5, theme: "As misericórdias se renovam a cada manhã." },
-  { name: "Ezequiel", chapters: 48, pace: 4.5, theme: "A glória que parte e volta: ossos secos revivem." },
-  { name: "Daniel", chapters: 12, pace: 4.5, theme: "Fidelidade na Babilônia e o Reino que não passa." },
+  {
+    name: "Jeremias",
+    chapters: 52,
+    pace: 4.5,
+    theme: "Um profeta em lágrimas e uma nova aliança.",
+  },
+  {
+    name: "Lamentações",
+    chapters: 5,
+    pace: 3.5,
+    theme: "As misericórdias se renovam a cada manhã.",
+  },
+  {
+    name: "Ezequiel",
+    chapters: 48,
+    pace: 4.5,
+    theme: "A glória que parte e volta: ossos secos revivem.",
+  },
+  {
+    name: "Daniel",
+    chapters: 12,
+    pace: 4.5,
+    theme: "Fidelidade na Babilônia e o Reino que não passa.",
+  },
   { name: "Oseias", chapters: 14, pace: 3, theme: "Um amor que não desiste do infiel." },
   { name: "Joel", chapters: 3, pace: 3, theme: "Derramarei o meu Espírito sobre toda carne." },
   { name: "Amós", chapters: 9, pace: 3, theme: "Corra o juízo como as águas." },
@@ -79,38 +164,81 @@ const OT: Book[] = [
 ];
 
 const WISDOM: Book[] = [
-  { name: "Salmos", chapters: 150, pace: 2.2, theme: "Orações e cânticos para todas as estações da alma." },
+  {
+    name: "Salmos",
+    chapters: 150,
+    pace: 2.2,
+    theme: "Orações e cânticos para todas as estações da alma.",
+  },
   { name: "Provérbios", chapters: 31, pace: 3, theme: "Sabedoria prática para a vida diária." },
 ];
 
 export const ACTS: BiblicalAct[] = [
   {
-    id: "nt", number: 1, title: "Novo Testamento", subtitle: "Evangelhos a Apocalipse",
-    description: "Começamos por Jesus. Os Evangelhos geram tração imediata e dão a lente para ler todo o resto.",
-    startDay: 1, endDay: 90, totalChapters: 260, period: "Jan – Mar",
+    id: "nt",
+    number: 1,
+    title: "Novo Testamento",
+    subtitle: "Evangelhos a Apocalipse",
+    description:
+      "Começamos por Jesus. Os Evangelhos geram tração imediata e dão a lente para ler todo o resto.",
+    startDay: 1,
+    endDay: 90,
+    totalChapters: 260,
+    period: "Jan – Mar",
   },
   {
-    id: "at", number: 2, title: "Antigo Testamento", subtitle: "Gênesis a Malaquias",
-    description: "Com Cristo no centro, mergulhamos na história da redenção: lei, reis, profetas e promessas.",
-    startDay: 91, endDay: 315, totalChapters: 748, period: "Abr – Nov",
+    id: "at",
+    number: 2,
+    title: "Antigo Testamento",
+    subtitle: "Gênesis a Malaquias",
+    description:
+      "Com Cristo no centro, mergulhamos na história da redenção: lei, reis, profetas e promessas.",
+    startDay: 91,
+    endDay: 315,
+    totalChapters: 748,
+    period: "Abr – Nov",
   },
   {
-    id: "sabedoria", number: 3, title: "Sabedoria & Adoração", subtitle: "Salmos e Provérbios",
+    id: "sabedoria",
+    number: 3,
+    title: "Sabedoria & Adoração",
+    subtitle: "Salmos e Provérbios",
     description: "Fechamos o ano em louvor e sabedoria prática, coroando dezembro com oração.",
-    startDay: 316, endDay: 365, totalChapters: 181, period: "Nov – Dez",
+    startDay: 316,
+    endDay: 365,
+    totalChapters: 181,
+    period: "Nov – Dez",
   },
 ];
 
 const ACT_BOOKS: Record<ActId, Book[]> = { nt: NT, at: OT, sabedoria: WISDOM };
 
 export const TOTAL_DAYS = 365;
-export const MONTHS = ["Janeiro", "Fevereiro", "Março", "Abril", "Maio", "Junho", "Julho", "Agosto", "Setembro", "Outubro", "Novembro", "Dezembro"] as const;
+export const MONTHS = [
+  "Janeiro",
+  "Fevereiro",
+  "Março",
+  "Abril",
+  "Maio",
+  "Junho",
+  "Julho",
+  "Agosto",
+  "Setembro",
+  "Outubro",
+  "Novembro",
+  "Dezembro",
+] as const;
 const DAYS_IN_MONTH = [31, 28, 31, 30, 31, 30, 31, 31, 30, 31, 30, 31] as const;
 
-interface Chapter { book: Book; n: number }
+interface Chapter {
+  book: Book;
+  n: number;
+}
 
 function flatten(books: Book[]): Chapter[] {
-  return books.flatMap((book) => Array.from({ length: book.chapters }, (_, i) => ({ book, n: i + 1 })));
+  return books.flatMap((book) =>
+    Array.from({ length: book.chapters }, (_, i) => ({ book, n: i + 1 })),
+  );
 }
 
 function dateOf(day: number): { month: number; date: number } {
@@ -182,7 +310,7 @@ export function getDay(day: number): ReadingDay {
 
 export function getAct(id: ActId): BiblicalAct {
   const act = ACTS.find((a) => a.id === id);
-  if (!act) throw new Error(`Ato inválido: ${id}`);
+  if (!act) throw new Error(`Fase inválida: ${id}`);
   return act;
 }
 

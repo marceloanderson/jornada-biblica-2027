@@ -27,8 +27,8 @@ export function Hero() {
           transition={{ duration: 0.7 }}
         >
           <div className="status-tag">
-            <span className="size-2 shrink-0 rounded-full bg-accent animate-pulse" /> INÍCIO EM 1º DE JANEIRO ·
-            GRUPO ABERTO
+            <span className="size-2 shrink-0 rounded-full bg-accent animate-pulse" /> INÍCIO EM 1º
+            DE JANEIRO · GRUPO ABERTO
           </div>
           <p className="mt-8 text-sm text-primary">JORNADA BÍBLICA 2027</p>
           <h1 className="hero-title mt-3">
@@ -57,41 +57,72 @@ export function Hero() {
               <Clock3 className="size-3.5" />
               ~15 min por dia
             </span>
-            <span>3 grandes atos</span>
+            <span>3 grandes fases</span>
           </div>
         </motion.div>
-        <div className="hero-bottom mt-12 flex flex-wrap items-end justify-between gap-6">
-          <a href="#metodologia" className="flex items-center gap-3 text-xs text-muted-foreground">
-            <span className="scroll-circle">
-              <ArrowDown className="size-4" />
-            </span>
-            Uma jornada. Três atos. Um propósito.
-          </a>
+        <div className="hero-bottom mt-12">
           <div className="hero-preview">
-            <div className="flex items-center justify-between gap-5">
+            <div className="grid gap-6 md:grid-cols-[1fr_auto_1.15fr] md:items-center">
               <div>
-                <p className="text-[10px] uppercase text-muted-foreground">
-                  {!hydrated || isPreview ? "SUA PRIMEIRA LEITURA" : "HOJE NA JORNADA"}
-                </p>
-                <p className="mt-1 font-display text-2xl">{day.reference}</p>
-                <p className="mt-1 text-[10px] text-muted-foreground">
-                  Dia {day.day} · Ato {act.number} · ~{day.minutes} min
-                </p>
+                <div className="flex items-center gap-2">
+                  <span className="size-2 shrink-0 rounded-full bg-primary" />
+                  <p className="text-[10px] font-semibold uppercase tracking-widest text-primary">
+                    {!hydrated || isPreview ? "Sua primeira leitura" : "Hoje na jornada"}
+                  </p>
+                </div>
+                <div className="mt-2 flex items-center justify-between gap-4">
+                  <div className="min-w-0">
+                    <p className="font-display text-3xl sm:text-4xl">{day.reference}</p>
+                    <p className="mt-1 text-xs text-muted-foreground">
+                      Dia {day.day} de 365 · Fase {act.number}: {act.title} · ~{day.minutes} min
+                    </p>
+                  </div>
+                  <Button
+                    asChild
+                    variant="glass"
+                    size="icon"
+                    className="size-11 shrink-0 rounded-full transition-transform hover:scale-105 hover:border-primary/50 hover:bg-primary/20"
+                  >
+                    <a href="#hoje" aria-label="Abrir leitura do dia">
+                      <ArrowUpRight className="size-5" />
+                    </a>
+                  </Button>
+                </div>
               </div>
-              <Button asChild variant="ghost" size="icon">
-                <a href="#hoje" aria-label="Abrir leitura do dia">
-                  <ArrowUpRight />
-                </a>
-              </Button>
+
+              {(!hydrated || isPreview) && (
+                <div aria-hidden="true" className="hidden h-16 w-px bg-border/60 md:block" />
+              )}
+
+              {(!hydrated || isPreview) && (
+                <div className="border-t border-border/60 pt-4 md:border-t-0 md:pt-0">
+                  <div className="mb-2.5 flex items-center justify-between">
+                    <p className="text-[10px] font-semibold uppercase tracking-widest text-muted-foreground">
+                      Contagem regressiva para 2027
+                    </p>
+                    <span className="text-[10px] font-medium text-primary">
+                      Início em 1º de Janeiro
+                    </span>
+                  </div>
+                  <Countdown />
+                </div>
+              )}
             </div>
-            {(!hydrated || isPreview) && (
-              <div className="mt-4 border-t border-border pt-3">
-                <p className="mb-2 text-[9px] uppercase text-muted-foreground">
-                  CONTAGEM REGRESSIVA PARA 2027
-                </p>
-                <Countdown />
-              </div>
-            )}
+          </div>
+
+          <div className="mt-8 flex justify-center">
+            <Button
+              asChild
+              variant="glass"
+              className="h-auto rounded-full px-5 py-2.5 text-xs font-medium transition-transform hover:scale-105 hover:border-primary/50 hover:bg-primary/20"
+            >
+              <a href="#metodologia" className="inline-flex items-center gap-2.5">
+                <span className="grid size-6 place-items-center rounded-full bg-primary/20 text-primary">
+                  <ArrowDown className="size-3.5" />
+                </span>
+                <span>Uma jornada. Três fases. Um propósito.</span>
+              </a>
+            </Button>
           </div>
         </div>
       </div>
