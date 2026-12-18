@@ -4,7 +4,7 @@ import hostPhoto from "@/assets/aboutnathalymoraes.jpg";
 export const siteConfig = {
   name: "Jornada Bíblica 2027",
   tagline: "A Bíblia Toda em Um Ano",
-  url: "",
+  url: "https://jornada-biblica-2027.vercel.app",
   whatsappGroupUrl: "https://chat.whatsapp.com/F9DU92sxpouDD4LTVO0X0x?s=cl&p=a&iam=2",
   host: {
     name: "Nathaly Moraes",

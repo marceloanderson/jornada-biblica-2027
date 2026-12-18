@@ -33,8 +33,8 @@ export const Route = createFileRoute("/")({
       { property: "og:image", content: ogImageUrl },
       { property: "og:image:secure_url", content: ogImageUrl },
       { property: "og:image:type", content: "image/jpeg" },
-      { property: "og:image:width", content: "800" },
-      { property: "og:image:height", content: "800" },
+      { property: "og:image:width", content: "1254" },
+      { property: "og:image:height", content: "1254" },
       {
         property: "og:image:alt",
         content: "Jornada Bíblica 2027 — Leitura Bíblica em 1 Ano — Salmos 119:105",
